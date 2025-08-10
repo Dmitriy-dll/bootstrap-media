@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Адаптивная сетка (Bootstrap)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="container-fluid">
+        <div class="row g-0">
+            <nav id="nav1" class="col-12 col-md-4 col-xl-12 order-md-1 order-xl-0 nav1 block">
+                NAV #1
+            </nav>
+            <header id="header" class="col-12 col-md-8 col-xl-12 order-md-0 order-xl-1 header block">
+                HEADER
+            </header>
+            <div id="nav2" class="col-12 col-md-12 col-xl-2 order-md-2 order-xl-2 nav2 block">
+                NAV #2
+            </div>
+            <main id="article" class="col-12 col-md-8 col-xl-7 order-md-3 order-xl-3 article block">
+                ARTICLE
+            </main>
+            <aside id="aside" class="col-12 col-md-4 col-xl-3 order-md-4 order-xl-4 aside block">
+                ASIDE
+            </aside>
+            <footer id="footer" class="col-12 order-md-5 order-xl-5 footer block">
+                FOOTER
+            </footer>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

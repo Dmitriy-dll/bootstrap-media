@@ -1,0 +1,26 @@
+
+.nav1    { background: #00bfff; }  
+.header  { background: #0066cc; }   
+.nav2    { background: #001f4d; }  
+.article { background: #cc0000; } 
+.aside   { background: #00b33c; } 
+.footer  { background: #800080; }  
+
+
+
+.container-fluid{
+  padding: 0;
+}
+
+.block {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  font-weight: 600;
+  font-size: 20px;
+  height: 100px;
+}
+
+
